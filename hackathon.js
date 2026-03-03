@@ -35,11 +35,16 @@ let addStudent = (students) => {
 
     if (checked.length() !== 0){
         alert(`ID đã tồn tại, vui lòng chọn ID khác`);
-    }else{
-
     }
 
     let score = +prompt(`Nhập điểm cần kiểm tra: `);
+    if(score )
+
+
+
+
+        //let newStudent = {id, namt, math, literature, english, };
+       // students.push(newStudent);
 }
 
 // cây 2
